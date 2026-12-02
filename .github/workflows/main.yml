@@ -1,4 +1,4 @@
-name: primeiro pipeline
+name: primeiro WorkFlow
 
 on:
   push:
